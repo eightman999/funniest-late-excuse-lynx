@@ -1,6 +1,6 @@
 import os
 
-MESSAGE = "Sorry I'm late, the elevator took the stairs and I had to wait for it to feel ready."
+MESSAGE = "Sorry I'm late: my reflection left without me, so I waited for the mirror to send a replacement."
 
 
 def main():
